@@ -10,3 +10,5 @@
  - Ülesanne 7 [x]
  - Ülesanne 8 [x]
  - Ülesanne 9 [x]
+ - Ülesanne 10 [x]
+ - Ülesanne 11 [x]
