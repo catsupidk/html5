@@ -8,3 +8,5 @@
  - Ülesanne 5 [x]
  - Ülesanne 6 [x]
  - Ülesanne 7 [x]
+ - Ülesanne 8 [x]
+ - Ülesanne 9 [x]
